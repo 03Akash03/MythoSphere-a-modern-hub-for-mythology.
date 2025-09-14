@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tales of Hindu Mythology</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+</head>
+<body>
+  <!-- 🌌 Hero Section -->
+  <header class="hero">
+    <h1>✨ Tales of Hindu Mythology ✨</h1>
+    <p>Explore timeless stories of gods, goddesses, and cosmic legends</p>
+    <a href="#stories" class="explore-btn">Explore Stories</a>
+  </header>
+
+  <!-- 🔍 Search -->
+  <div class="search-bar">
+    <input type="text" id="search" placeholder="Search for a god or story...">
+  </div>
+
+  <!-- 🌞 Daily Story Card -->
+  <div class="daily-story">
+    <h2>📖 Story of the Day</h2>
+    <div id="daily-story-box"></div>
+    <button id="read-daily-btn">Read Full Story</button>
+  </div>
+
+  <!-- 📚 Story Grid -->
+  <section id="stories" class="story-grid"></section>
+
+  <!-- 📖 Story Container (Reading Mode) -->
+  <div id="story-container" class="reading-overlay">
+    <button id="close-reading">✖</button>
+    <div id="story-display"></div>
+    <div class="story-controls">
+      <button id="increase-font">A+</button>
+      <button id="decrease-font">A-</button>
+      <button id="toggle-bg">🌓</button>
+    </div>
+  </div>
+
+  <!-- ⭐ Bookmarks -->
+  <div id="bookmarks">
+    <h3>⭐ My Bookmarked Stories</h3>
+    <ul id="bookmark-list"></ul>
+  </div>
+
+  <!-- 🎶 Music Controls -->
+  <div id="music-controls">
+    <button id="music-toggle">▶️ Play Music</button>
+    <input type="range" id="music-volume" min="0" max="1" step="0.05" value="0.5">
+  </div>
+
+
+
+  <!-- 📊 Scroll Progress Bar -->
+  <div id="progress-bar"></div>
+
+
+  <!-- 📘 Story Quiz Modal -->
+<div id="story-quiz-modal" class="quiz-modal">
+  <div class="quiz-modal-content">
+    <span class="close-quiz">&times;</span>
+    <h3 id="quiz-question"></h3>
+    <div id="quiz-options"></div>
+    <p id="quiz-feedback"></p>
+  </div>
+</div>
+
+<div class="particles"></div>
+
+
+<!-- 🌟 Left Vertical Sidebar -->
+<div class="sidebar">
+  <a href="#stories" title="Stories"><i class="fas fa-book-open"></i></a>
+  <a href="#bookmarks" title="Bookmarks"><i class="fas fa-bookmark"></i></a>
+  <a href="#music-controls" title="Music"><i class="fas fa-music"></i></a>
+  <a href="#settings" title="Settings"><i class="fas fa-cog"></i></a>
+  <a href="#feedback" title="Feedback"><i class="fas fa-comment-alt"></i></a>
+  <a href="#top" title="Back to Top"><i class="fas fa-arrow-up"></i></a>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

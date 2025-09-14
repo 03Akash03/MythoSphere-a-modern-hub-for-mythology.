@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "title": "The Birth of Ganesha",
+    "summary": "How Goddess Parvati created Ganesha from sandalwood paste.",
+    "image": "Ganesh_1.jpg",
+    "content": "One day, Goddess Parvati created a boy from sandalwood paste and breathed life into him...",
+    "quiz": {
+      "questions": [
+        {
+          "q": "Who created Ganesha?",
+          "options": ["Lord Shiva", "Lord Vishnu", "Goddess Parvati", "Indra"],
+          "answer": "Goddess Parvati"
+        },
+        {
+          "q": "What material did Parvati use to create Ganesha?",
+          "options": ["Clay", "Sand", "Sandalwood paste", "Milk"],
+          "answer": "Sandalwood paste"
+        },
+        {
+          "q": "Who cut off Ganesha’s head?",
+          "options": ["Vishnu", "Indra", "Shiva", "Brahma"],
+          "answer": "Shiva"
+        },
+        {
+          "q": "Which animal’s head was placed on Ganesha?",
+          "options": ["Lion", "Elephant", "Horse", "Bull"],
+          "answer": "Elephant"
+        },
+        {
+          "q": "What is Ganesha known as?",
+          "options": ["Remover of Obstacles", "God of Fire", "Lord of Heaven", "King of Asuras"],
+          "answer": "Remover of Obstacles"
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "title": "Samudra Manthan – Churning of the Ocean",
+    "summary": "Devas and Asuras churn the cosmic ocean to obtain Amrit.",
+    "image": "Samudra-Manthan.png",
+    "content": "The Devas and Asuras together churned the ocean using Mount Mandara...",
+    "quiz": {
+      "questions": [
+        {
+          "q": "Which mountain was used as the churning rod?",
+          "options": ["Mount Meru", "Mount Mandara", "Kailash", "Vindhya"],
+          "answer": "Mount Mandara"
+        },
+        {
+          "q": "Which snake was used as the rope?",
+          "options": ["Sheshnag", "Takshak", "Vasuki", "Ananta"],
+          "answer": "Vasuki"
+        },
+        {
+          "q": "Who drank the poison Halahala?",
+          "options": ["Vishnu", "Brahma", "Shiva", "Indra"],
+          "answer": "Shiva"
+        },
+        {
+          "q": "Which Goddess emerged from the ocean?",
+          "options": ["Durga", "Lakshmi", "Parvati", "Saraswati"],
+          "answer": "Lakshmi"
+        },
+        {
+          "q": "What was the main goal of Samudra Manthan?",
+          "options": ["Wealth", "Amrit (nectar of immortality)", "Weapons", "Moon"],
+          "answer": "Amrit (nectar of immortality)"
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "title": "The Descent of Ganga",
+    "summary": "Bhagiratha brings the River Ganga to Earth.",
+    "image": "ganga.jpg",
+    "content": "King Bhagiratha prayed to Lord Shiva to bring Ganga down from heaven to cleanse his ancestors' ashes. Ganga descended with great force. Shiva caught her in his matted hair and released her gently to Earth."
+  },
+  {
+    "id": 4,
+    "title": "The Curse of Ahalya",
+    "summary": "Ahalya was turned to stone and liberated by Rama.",
+    "image": "Ahalya.jpg",
+    "content": "Ahalya, wife of Sage Gautama, was tricked by Indra who disguised himself as her husband. Gautama cursed her to become stone. Lord Rama’s touch liberated her during his journey with Vishwamitra."
+  },
+  {
+    "id": 5,
+    "title": "Krishna Lifts Govardhan",
+    "summary": "Krishna protects villagers from Indra’s wrath.",
+    "image": "Gova.webp",
+    "content": "When villagers worshipped Govardhan hill instead of Indra, the rain god became angry. Krishna lifted the hill with his little finger and sheltered the villagers and cattle beneath it for seven days."
+  },
+  {
+    "id": 6,
+    "title": "Narasimha Avatar",
+    "summary": "Vishnu appears as half-lion, half-man to protect Prahlada.",
+    "image": "Nar.jpg",
+    "content": "Hiranyakashipu could not be killed by man or beast, indoors or outdoors, day or night. His son Prahlada worshipped Vishnu. Vishnu appeared as Narasimha (half-lion, half-man) at twilight on a threshold and killed Hiranyakashipu."
+  },
+  {
+    "id": 7,
+    "title": "Sita’s Swayamvar",
+    "summary": "Rama breaks Shiva’s bow to marry Sita.",
+    "image": "swayam.avif",
+    "content": "King Janaka arranged a swayamvar where suitors had to lift Shiva’s bow. Many failed. Rama lifted and broke it, winning Sita’s hand."
+  },
+  {
+    "id": 8,
+    "title": "Draupadi’s Vastraharan",
+    "summary": "Krishna protects Draupadi during the dice game humiliation.",
+    "image": "Haran.crdownload",
+    "content": "After Yudhishthira lost Draupadi in a dice game, Dushasana tried to disrobe her in court. Draupadi prayed to Krishna, who provided endless cloth, saving her honor."
+  },
+  {
+    "id": 9,
+    "title": "Hanuman and the Sanjeevani Herb",
+    "summary": "Hanuman carries a mountain to save Lakshmana.",
+    "image": "herb.jpg",
+    "content": "During the war in Lanka, Lakshmana was wounded. Hanuman was sent to fetch Sanjeevani from the Himalayas. Unable to identify it, he lifted the entire mountain and brought it to Lanka."
+  },
+  {
+    "id": 10,
+    "title": "The Birth of Saraswati",
+    "summary": "Goddess of wisdom emerges from Brahma.",
+    "image": "Sara.webp",
+    "content": "From Brahma’s mouth emerged Saraswati, goddess of wisdom. She is depicted with a veena and swan, representing knowledge and purity."
+  },
+  {
+    "id": 11,
+    "title": "Shiva Drinking Halahala",
+    "summary": "Shiva consumes poison during Samudra Manthan to save the universe.",
+    "image": "Hala.png",
+    "content": "During the churning of the ocean, Halahala poison emerged. To protect creation, Shiva drank it. His throat turned blue, earning the name Neelkanth."
+  },
+  {
+    "id": 12,
+    "title": "The Story of Parvati",
+    "summary": "Parvati’s devotion and penance to marry Shiva.",
+    "image": "Par.jpeg",
+    "content": "Parvati performed intense penance to win Shiva’s love. Shiva, initially indifferent, was eventually moved by her devotion and married her, symbolizing union of energy and consciousness."
+  },
+  {
+    "id": 13,
+    "title": "Vamana Avatar",
+    "summary": "Vishnu as a dwarf Brahmin humbles Bali.",
+    "image": "Vam.png",
+    "content": "King Bali performed a yagna to gain power over the three worlds. Vishnu appeared as Vamana, a dwarf Brahmin, and asked for three paces of land. He grew huge and covered the heavens and earth in three steps, humbling Bali."
+  },
+  {
+    "id": 14,
+    "title": "Rama and the Golden Deer",
+    "summary": "Ravana lures Sita with the golden deer.",
+    "image": "Gold.avif",
+    "content": "Ravana sent a magical golden deer to lure Rama and Lakshmana away. Sita was abducted by Ravana during their absence, leading to the epic battle in Lanka."
+  },
+  {
+    "id": 15,
+    "title": "Indra and the Curse of Sage Gautama",
+    "summary": "Indra’s arrogance leads to a curse from Sage Gautama.",
+    "image": "gaut.jpg",
+    "content": "Indra tried to seduce Ahalya, wife of Sage Gautama. The sage cursed Indra, giving him a thousand marks on his body, teaching humility to the king of gods."
+  },
+  {
+    "id": 16,
+    "title": "Durga Slays Mahishasura",
+    "summary": "Goddess Durga defeats the buffalo demon Mahishasura.",
+    "image": "Durg.png",
+    "content": "Mahishasura terrorized the gods. Goddess Durga, created by combining divine energies, battled Mahishasura for nine days and nights and killed him, celebrated as Navratri."
+  },
+  {
+    "id": 17,
+    "title": "The Churning of the Ocean of Milk",
+    "summary": "Cosmic cooperation yields divine treasures.",
+    "image": "chu.jpeg",
+    "content": "Devas and Asuras churned the ocean for Amrit. Various divine objects appeared including Airavata, Kamadhenu, Lakshmi, and the moon, representing abundance and wisdom."
+  },
+  {
+    "id": 18,
+    "title": "The Story of Kartikeya",
+    "summary": "God of war, son of Shiva and Parvati.",
+    "image": "kk.webp",
+    "content": "Kartikeya was born to defeat the demon Tarakasura. Raised by the Krittikas, he grew into a mighty warrior, symbolizing courage, strategy, and victory over evil."
+  },
+  {
+    "id": 19,
+    "title": "The Destruction of Tripura",
+    "summary": "Shiva destroys the three demon cities.",
+    "image": "tri.avif",
+    "content": "The demon brothers built three indestructible cities in the sky. Shiva, with his cosmic arrow, destroyed them simultaneously, signifying divine justice."
+  },
+  {
+    "id": 20,
+    "title": "The Story of Prahlada",
+    "summary": "Devotion of Prahlada protects him from his father.",
+    "image": "Pra.jpg",
+    "content": "Prahlada, a devotee of Vishnu, was persecuted by his father, Hiranyakashipu. Despite threats, Prahlada’s faith remained strong, showing devotion over fear."
+  },
+  {
+    "id": 21,
+    "title": "Ravana and Shiva’s Boon",
+    "summary": "Ravana gains power through Shiva’s blessing.",
+    "image": "rav.avif",
+    "content": "Ravana performed penance to please Shiva. Shiva granted him boons that made him powerful, but his arrogance ultimately led to his downfall."
+  },
+  {
+    "id": 22,
+    "title": "Vishnu Saves Gajendra",
+    "summary": "Vishnu rescues an elephant from a crocodile.",
+    "image": "gaj.jpg",
+    "content": "Gajendra, a devoted elephant, was caught by a crocodile while bathing. He prayed to Vishnu. Vishnu appeared on Garuda and freed Gajendra, symbolizing divine grace."
+  },
+  {
+    "id": 23,
+    "title": "Shiva and the Ganas",
+    "summary": "Shiva commands his celestial attendants, the Ganas.",
+    "image": "gan.webp",
+    "content": "Shiva, the lord of destruction, commands a host of attendants called Ganas. They assist him in cosmic duties and are emblematic of control over primal energies."
+  },
+  {
+    "id": 24,
+    "title": "The Marriage of Shiva and Parvati",
+    "summary": "Divine union after penance and trials.",
+    "image": "mar.webp",
+    "content": "Parvati’s devotion and penance finally earned Shiva’s love. Their marriage symbolizes the harmony of energy (Shakti) and consciousness (Shiva)."
+  },
+  {
+    "id": 25,
+    "title": "The Churning of Mount Mandara",
+    "summary": "The mountain used as a churning rod to obtain treasures.",
+    "image": "mou.webp",
+    "content": "Mount Mandara was used as the churning rod during Samudra Manthan. Many divine treasures appeared, symbolizing collaboration of opposing forces for creation."
+  },
+  {
+    "id": 26,
+    "title": "Vishnu and the Demon Narakasura",
+    "summary": "Krishna defeats Narakasura to save the world.",
+    "image": "nark.jpg",
+    "content": "Narakasura created havoc on Earth. Krishna, accompanied by Satyabhama, killed him, freeing prisoners and restoring dharma."
+  },
+  {
+    "id": 27,
+    "title": "The Story of Shakuntala",
+    "summary": "Love and reunion with King Dushyanta.",
+    "image": "shak.jpg",
+    "content": "Shakuntala, born to sage Vishwamitra and Menaka, grew in hermitage. She met King Dushyanta, married him, but was cursed to be forgotten. Eventually, love and destiny reunited them."
+  },
+  {
+    "id": 28,
+    "title": "The Story of Rukmini",
+    "summary": "Rukmini elopes with Krishna.",
+    "image": "ruk.jpg",
+    "content": "Rukmini, princess of Vidarbha, loved Krishna. She was to marry Shishupala. Krishna abducted her with her consent, showing divine love triumphing over societal constraints."
+  },
+  {
+    "id": 29,
+    "title": "The Story of Bhishma",
+    "summary": "Bhishma’s vow and loyalty.",
+    "image": "bhi.webp",
+    "content": "Bhishma vowed lifelong celibacy to ensure his father’s happiness. His loyalty and wisdom influenced the Mahabharata, symbolizing duty and sacrifice."
+  },
+  {
+    "id": 30,
+    "title": "The Story of Karna",
+    "summary": "Karna, the tragic hero of Mahabharata.",
+    "image": "karn.webp",
+    "content": "Karna, born to Kunti and Surya, was raised by a charioteer family. Despite being noble and skilled, his loyalty to Duryodhana led to tragic consequences."
+  },
+  {
+    "id": 31,
+    "title": "The Story of Shani Dev",
+    "summary": "Shani Dev, the god of karma and justice.",
+    "image": "shan.webp",
+    "content": "Shani Dev punishes wrongdoers and rewards the righteous. His presence teaches responsibility, discipline, and moral living."
+  },
+  {
+    "id": 32,
+    "title": "The Story of Prajapati Daksha",
+    "summary": "Daksha’s conflict with Shiva and Sati.",
+    "image": "dak.jpg",
+    "content": "Daksha insulted Shiva during a Yagna. Sati, Shiva’s wife, immolated herself in protest, leading to cosmic events including the destruction of Daksha’s yagna."
+  },
+  {
+    "id": 33,
+    "title": "The Story of Kamadeva",
+    "summary": "God of love resurrected by Shiva.",
+    "image": "kam.jpg",
+    "content": "Kamadeva tried to disturb Shiva’s meditation. Shiva opened his third eye and burnt him. Later, at Rati’s prayers, Shiva restored Kamadeva’s form, showing forgiveness and love."
+  },
+  {
+    "id": 34,
+    "title": "The Story of Tulsi",
+    "summary": "Tulsi plant and its divine significance.",
+    "image": "tul.webp",
+    "content": "Tulsi is considered sacred, representing devotion to Vishnu. Worshiping Tulsi is believed to bring spiritual purification and prosperity."
+  },
+  {
+    "id": 35,
+    "title": "The Story of Savitri and Satyavan",
+    "summary": "Savitri outwits Yama to save her husband.",
+    "image": "sav.jpeg",
+    "content": "Savitri, through devotion and intelligence, persuaded Yama, the god of death, to restore her husband Satyavan’s life, symbolizing loyalty and cleverness."
+  },
+  {
+    "id": 36,
+    "title": "The Story of Vali and Sugriva",
+    "summary": "Rama helps Sugriva regain his kingdom.",
+    "image": "val.jpg",
+    "content": "Vali and Sugriva, Vanara brothers, had a conflict. Rama helped Sugriva regain his throne and friendship with Hanuman played a pivotal role."
+  },
+  {
+    "id": 37,
+    "title": "The Story of Narada",
+    "summary": "Narada, the divine sage and messenger.",
+    "image": "narad.jpeg",
+    "content": "Narada travels across realms delivering messages, often stirring events to teach lessons. He symbolizes wisdom, devotion, and playful mischief."
+  },
+  {
+    "id": 38,
+    "title": "The Story of Garuda",
+    "summary": "Garuda, the eagle mount of Vishnu.",
+    "image": "gar.webp",
+    "content": "Garuda is the mighty bird that serves Vishnu. His devotion and courage symbolize speed, vigilance, and divine service."
+  },
+  {
+    "id": 39,
+    "title": "The Story of Chandra",
+    "summary": "Moon god and his role in Hindu cosmology.",
+    "image": "chand.webp",
+    "content": "Chandra rides across the night sky in a chariot drawn by ten white horses. Worshiping him is associated with calmness, fertility, and mental peace."
+  },
+  {
+    "id": 40,
+    "title": "The Story of Agni",
+    "summary": "Agni, god of fire and divine messenger.",
+    "image": "agni.webp",
+    "content": "Agni consumes offerings in yagnas and carries them to the gods. He symbolizes purification, energy, and communication with divine forces."
+  }
+]
